@@ -1,0 +1,7 @@
+cd /Users/suzanneweiss/Documents/WhoDied.Com
+git init
+git add .
+git commit -m "Initial Who Died launch"
+git branch -M main
+git remote add origin https://github.com/suzyweiss-rgb/whodied.git
+git push -u origin main
